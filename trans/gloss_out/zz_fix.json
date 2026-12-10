@@ -83,5 +83,160 @@
 "en": "Longtail Clan",
 "ja": "長尾の一族",
 "keep": true
+},
+{
+"en": "Brigand Archer",
+"ja": "山賊の射手",
+"keep": true
+},
+{
+"en": "Cave Stair West",
+"ja": "西向きの洞窟階段",
+"keep": true
+},
+{
+"en": "CaveStair D West",
+"ja": "西向きの洞窟階段",
+"keep": true
+},
+{
+"en": "Control Foes",
+"ja": "敵を支配",
+"keep": true
+},
+{
+"en": "Cryos Demon",
+"ja": "クライオスデーモン",
+"keep": true
+},
+{
+"en": "Crystal Wyrmkin",
+"ja": "水晶の竜族",
+"keep": true
+},
+{
+"en": "Disruption Ward",
+"ja": "妨害の結界",
+"keep": true
+},
+{
+"en": "Enraged Wyrmkin",
+"ja": "激怒の竜族",
+"keep": true
+},
+{
+"en": "Etunimdiam",
+"ja": "エトゥニムディアム",
+"keep": true
+},
+{
+"en": "Fire Ward",
+"ja": "火の結界",
+"keep": true
+},
+{
+"en": "Ghall-Ihrno",
+"ja": "ガル・イルノ",
+"keep": true
+},
+{
+"en": "Green Demonspawn",
+"ja": "緑の悪魔児",
+"keep": true
+},
+{
+"en": "Green Wyrmkin",
+"ja": "緑の竜族",
+"keep": true
+},
+{
+"en": "Hunting the Wyrm",
+"ja": "竜狩り",
+"keep": true
+},
+{
+"en": "Ice Ward",
+"ja": "氷の結界",
+"keep": true
+},
+{
+"en": "Inferno Wyrmkin",
+"ja": "業火の竜族",
+"keep": true
+},
+{
+"en": "Lich Anastasia",
+"ja": "リッチアナスタシア",
+"keep": true
+},
+{
+"en": "Message: Bargha",
+"ja": "伝言: バルガ",
+"keep": true
+},
+{
+"en": "Message: Dharmon",
+"ja": "伝言: ダーモン",
+"keep": true
+},
+{
+"en": "Message: Fort Dranlon",
+"ja": "伝言: ドランロン砦",
+"keep": true
+},
+{
+"en": "Message: The Castle",
+"ja": "伝言: 城",
+"keep": true
+},
+{
+"en": "Mine",
+"ja": "地雷",
+"keep": true
+},
+{
+"en": "Plate",
+"ja": "皿",
+"keep": true
+},
+{
+"en": "Quickghast",
+"ja": "クイックガスト",
+"keep": true
+},
+{
+"en": "Slavemaster Kragg",
+"ja": "奴隷監督クラッグ",
+"keep": true
+},
+{
+"en": "Slith Charmbearer",
+"ja": "スリスのお守り持ち",
+"keep": true
+},
+{
+"en": "Spitting Wyrmkin",
+"ja": "唾吐く竜族",
+"keep": true
+},
+{
+"en": "Steel Ward",
+"ja": "鋼の結界",
+"keep": true
+},
+{
+"en": "Venom Ward",
+"ja": "毒の結界",
+"keep": true
+},
+{
+"en": "Vicious Boremaggot",
+"ja": "凶暴ボアマゴット",
+"keep": true
+},
+{
+"en": "Wyrmkin Tails",
+"ja": "竜族の尾",
+"keep": true
 }
 ]

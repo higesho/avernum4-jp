@@ -65,7 +65,7 @@ id	english	japanese
 972	Mass Curing	集団治療
 973	Steel Skin	鋼の肌
 974	Divine Fire	聖なる炎
-975	Control Foes	敵支配
+975	Control Foes	敵を支配
 976	Enduring Armor	持久の鎧
 977	Return Life	生命回帰
 978	Divine Retribution	神の懲罰
@@ -195,7 +195,7 @@ id	english	japanese
 1402	Save Game	ゲームをセーブ
 1403	Load Saved Game	保存したゲームを読み込む
 1405	Preferences	環境設定
-1406	About Avernum 4	Avernum 4について
+1406	About Avernum 4	アヴァーナム4について
 1409	Return To Main Screen	タイトル画面に戻る
 1410	Soldier	兵士
 1411	Berserker	狂戦士
@@ -216,7 +216,7 @@ id	english	japanese
 1426	Some people dare to rebel against the Empire. They have to be good at everything if they want to survive, though they don't have the freedom to excel at any one thing. A rebel tends to have some skill with weapons, traps, and lore.	帝国に逆らう者もいます。生き延びるには何でもこなせる必要がありますが、一つのことを極める自由はありません。反逆者は、武器、罠、知識のどれにもある程度の技量を持つことが多いです。
 1427	Hedge wizards live in the remote villages of the Empire, where they help the locals with their magical skills. This sort of character is good at magic and has a little bit of training in priestly healing spells.	田舎魔術師は、帝国の辺境の村に住み、魔法の技で村人を助けます。魔術に優れ、祈祷の治療呪文も少し身につけています。
 1428	Shamans are the priests of the back hills. A shaman isn't quite as good at spells as a priest, but makes up for it by being good with a sword. Shamans are hardy folk.	シャーマンは、奥地の丘陵に住む司祭です。呪文は司祭ほど優れていませんが、剣の扱いで補います。シャーマンは頑健な人々です。
-1429	Skilled Avernum 4 players can make their own custom characters. Custom characters start with 75 skill points you can allocate to make your ideal adventurers.	熟練したAvernum 4のプレイヤーは、自分でキャラクターを作れます。カスタムキャラクターは、理想の冒険者に仕立てるため、75点の技能点を振り分けて始めます。
+1429	Skilled Avernum 4 players can make their own custom characters. Custom characters start with 75 skill points you can allocate to make your ideal adventurers.	熟練したアヴァーナム4のプレイヤーは、自分でキャラクターを作れます。カスタムキャラクターは、理想の冒険者に仕立てるため、75点の技能点を振り分けて始めます。
 1501	Copy of Scrolls	巻物の写し
 1502	Philip's Ring	フィリップの指輪
 1503	Philip's Letter	フィリップの手紙
@@ -315,16 +315,16 @@ id	english	japanese
 1649	You dug this nasty thing out of some fungus in the Almaria orchards.	アルマリアの果樹園の菌の中から掘り出した、いやなものだ。
 1650	This tail once belonged to a wyrmkin. Now it's yours.	この尾はかつて竜族のものだった。今はあなたのものだ。
 1660	null item	無効のアイテム
-1801	Welcome to Avernum 4	Avernum 4へようこそ
+1801	Welcome to Avernum 4	アヴァーナム4へようこそ
 1802	Welcome to the world of Avernum! You are about to create a band of adventurers and explore the underworld. You will meet people, accept quests, solve puzzles, and fight many exotic and cunning foes. You will gain wealth and power and, hopefully, fame.	アヴァーナムの世界へようこそ！　冒険者の一行を作り、地下世界を探検しましょう。人々と出会い、クエストを受け、謎を解き、奇怪で狡猾な敵と戦います。富と力、そして名声も手にできるかもしれません。
 1803	You'll become involved in a shadowy war and a deadly struggle which will take you through strange lands, bandit cities, and the depths of the underworld. Your mission: discover who has attacked your homeland and stop them before everything falls apart.	あなたは、陰の戦いと死闘に巻き込まれます。旅は奇妙な土地や山賊の都市、地下世界の奥深くにまで及びます。使命は、祖国を襲った者の正体を突き止め、すべてが崩れ去る前に阻止することです。
-1804	Avernum 4 is designed to be easy for a new player to learn. There is a tutorial and ample in-game help. However, like most fantasy role-playing games, it has a lot of detail. Fortunately, if you get stuck, these instructions are here to help you out.	Avernum 4は、新しいプレイヤーでも遊びやすいように作られています。チュートリアルと、ゲーム内の充実したヘルプがあります。とはいえ、多くのファンタジーRPGと同じく、細部は盛りだくさんです。行き詰まったら、この説明書が助けになります。
-1805	Also, bear in mind that Avernum 4 is shareware. The demo contains the first fifth of the game. To play the rest, you need to get a password from Spiderweb Software. To learn more, read the section titled How To Order.	また、Avernum 4はシェアウェアであることを覚えておいてください。デモでは全体の5分の1を遊べます。残りを遊ぶには、Spiderweb Softwareからパスワードを入手する必要があります。詳しくは「購入方法」の項目を読んでください。
-1806	Finally, have fun! The world of Avernum is truly enormous, with hundreds of quests, dozens of cities and settlements, and a multitude of cunning foes.	最後に、楽しんでください！　Avernumの世界は本当に広大で、数百のクエスト、数十の都市と集落、そして多くの狡猾な敵がいます。
+1804	Avernum 4 is designed to be easy for a new player to learn. There is a tutorial and ample in-game help. However, like most fantasy role-playing games, it has a lot of detail. Fortunately, if you get stuck, these instructions are here to help you out.	アヴァーナム4は、新しいプレイヤーでも遊びやすいように作られています。チュートリアルと、ゲーム内の充実したヘルプがあります。とはいえ、多くのファンタジーRPGと同じく、細部は盛りだくさんです。行き詰まったら、この説明書が助けになります。
+1805	Also, bear in mind that Avernum 4 is shareware. The demo contains the first fifth of the game. To play the rest, you need to get a password from Spiderweb Software. To learn more, read the section titled How To Order.	また、アヴァーナム4はシェアウェアであることを覚えておいてください。デモでは全体の5分の1を遊べます。残りを遊ぶには、Spiderweb Softwareからパスワードを入手する必要があります。詳しくは「購入方法」の項目を読んでください。
+1806	Finally, have fun! The world of Avernum is truly enormous, with hundreds of quests, dozens of cities and settlements, and a multitude of cunning foes.	最後に、楽しんでください！　アヴァーナムの世界は本当に広大で、数百のクエスト、数十の都市と集落、そして多くの狡猾な敵がいます。
 1811	How To Order	購入方法
-1812	This copy of Avernum 4 is fully registered. Thank you very much for supporting indie game development!	このAvernum 4のコピーは、すべて登録済みです。インディーゲームの開発を支えてくださり、誠にありがとうございます！
+1812	This copy of Avernum 4 is fully registered. Thank you very much for supporting indie game development!	このアヴァーナム4のコピーは、すべて登録済みです。インディーゲームの開発を支えてくださり、誠にありがとうございます！
 1821	Helpful Hints	役立つヒント
-1822	Here are some tips which will make playing Avernum 4 a much more pleasant experience:	Avernum 4をより快適に遊ぶためのコツを紹介します。
+1822	Here are some tips which will make playing Avernum 4 a much more pleasant experience:	アヴァーナム4をより快適に遊ぶためのコツを紹介します。
 1823	Blessing magic (like War Blessing, Protection, and especially Haste) is incredibly useful for tough fights.	祝福の魔法（戦争の加護、防護、特に加速）は、厳しい戦いで非常に役立ちます。
 1824	When in combat, you can end a character's turn early by pressing the space bar or clicking on him or her.	戦闘中は、スペースキーを押すか、キャラクターをクリックすると、そのキャラクターの手番を早く終えられます。
 1825	Type '1'-'4' to select characters in your group. This also works to target them for healing spells.	1〜4の数字キーを押すと、一行の中のキャラクターを選べます。回復呪文の対象にするときにも使えます。
@@ -332,8 +332,8 @@ id	english	japanese
 1827	To save the game, type Control-S. To open a saved game, type Control-O. To quit, type Control-Q. To bring up these instructions, press F1.	ゲームをセーブするにはControl-S、保存したゲームを開くにはControl-O、終了するにはControl-Qを押します。この説明を表示するにはF1キーを押します。
 1828	When you hold down the Tab key, you will see labels identifying all of the buttons. You will also see the names of all of the characters on the screen.	Tabキーを押したままにすると、すべてのボタンのラベルが表示されます。画面上のすべてのキャラクターの名前も見られます。
 1829	Press the Quick Spell buttons (the four buttons with question marks on them) to set them to spells you use a lot. On the Inventory Screen, drop items in the Quick Use slots to be able to quickly access them from the main screen.	クイック呪文ボタン（疑問符の付いた4つのボタン）に、よく使う呪文を設定できます。持ち物画面では、アイテムをクイック使用の欄に入れると、メイン画面からすぐ使えます。
-1830	If you get lost a lot, press the World Map button (on the right side of the screen) for a full view of all of Avernum.	道に迷いやすいときは、画面右側の世界地図ボタンを押すと、Avernum全体を見渡せます。
-1831	Avernum 4 Credits	Avernum 4のクレジット
+1830	If you get lost a lot, press the World Map button (on the right side of the screen) for a full view of all of Avernum.	道に迷いやすいときは、画面右側の世界地図ボタンを押すと、アヴァーナム全体を見渡せます。
+1831	Avernum 4 Credits	アヴァーナム4のクレジット
 1832	Concept, Design, Programming: Jeff Vogel |	コンセプト、デザイン、プログラミング：Jeff Vogel |
 1833	Terrain Icon Design, Line Art, Opening Screen: Andrew Hunter (wormius@gmail.com) |	地形アイコンのデザイン、線画、オープニング画面：Andrew Hunter (wormius@gmail.com) |
 1834	Character Icon Design, Office Manager, Editor: Linda Strout |Business Manager, Design Assistant: Mariann Krizsan |	キャラクターアイコンのデザイン、事務所管理、編集：Linda Strout |事業管理、デザインアシスタント：Mariann Krizsan |
@@ -343,10 +343,10 @@ id	english	japanese
 1838	Beta Testers (Windows): Michael 'txa1265' Anderson, H. Clower, Meredith Dixon, Taylor 'Flake' Foster, Dawn L. Gilliland, Jason 'Haplo' Hobbs, Ermal Alb Hysi, Bill Kilmer, Jason Konoske, Michael Longergan, Michael Nack, Dan Nicholson	ベータテスター（Windows）：Michael 'txa1265' Anderson, H. Clower, Meredith Dixon, Taylor 'Flake' Foster, Dawn L. Gilliland, Jason 'Haplo' Hobbs, Ermal Alb Hysi, Bill Kilmer, Jason Konoske, Michael Longergan, Michael Nack, Dan Nicholson
 1839	Jacob Ossar, Matt Pasek, Heidi Schaub, Hillel Spielman, Laura Steiner, Dave 'GSV' Storey, Scott Tarwid, Gregory Treadway, Andy Weill, Master Xan	Jacob Ossar, Matt Pasek, Heidi Schaub, Hillel Spielman, Laura Steiner, Dave 'GSV' Storey, Scott Tarwid, Gregory Treadway, Andy Weill, Master Xan
 1841	Getting Started	はじめに
-1842	When you run Avernum 4, you will be looking at the title screen. From here, you can ...	Avernum 4を起動すると、タイトル画面が表示されます。ここから次のことができます……
+1842	When you run Avernum 4, you will be looking at the title screen. From here, you can ...	アヴァーナム4を起動すると、タイトル画面が表示されます。ここから次のことができます……
 1843	Start New Game - Start a new game. You will be given a band of four pre-generated characters. After you edit them, you will enter the world of Avernum. Read the next chapter to find out more about creating a party.	新しいゲーム――新しいゲームを始めます。あらかじめ用意された4人のキャラクターが与えられます。編集した後、アヴァーナムの世界に入ります。パーティーの作り方については、次の章で詳しく説明します。
 1844	Load Saved Game - Displays a window where you can select and load a saved game.	保存したゲームを読み込む――保存したゲームを選んで読み込めるウィンドウを表示します。
-1845	How To Order - Avernum 4 is distributed as shareware. You can play the first fifth of the game for free. Select this to find out how to pay and play the entire game.	購入方法――Avernum 4はシェアウェアとして配布されています。ゲームの最初の5分の1は無料で遊べます。これを選ぶと、支払い方法と全編の遊び方が分かります。
+1845	How To Order - Avernum 4 is distributed as shareware. You can play the first fifth of the game for free. Select this to find out how to pay and play the entire game.	購入方法――アヴァーナム4はシェアウェアとして配布されています。ゲームの最初の5分の1は無料で遊べます。これを選ぶと、支払い方法と全編の遊び方が分かります。
 1846	Register Copy - After you've registered, enter the password we give you here to be able to play the entire game.	コピーを登録――登録後にもらったパスワードをここに入力すると、全編を遊べるようになります。
 1847	Instructions - See these instructions. |Game Options - Change game settings and difficulty.	説明書――このヘルプを表示します。|ゲームオプション――ゲームの設定と難易度を変更します。
 1848	Credits - See all of the hard-working people who brought this fine electronic entertainment to you.	クレジット――このすばらしいゲームを作り上げた、勤勉な人々を見られます。
@@ -529,7 +529,7 @@ id	english	japanese
 2074	Note, however, that if you are still under attack, combat will immediately begin again.	ただし、まだ攻撃を受けている場合は、すぐにまた戦闘が始まります。
 2075	Attack Strength	攻撃力
 2076	When you attack something with a weapon or spell, Avernum 4 calculates your attack strength. This number represents how effective the attack is. The way this number is calculated depends on the type of attack:	武器や呪文で何かを攻撃すると、アヴァーナム4は攻撃力を計算します。この数値は、攻撃がどれほど効果的かを表します。その計算方法は攻撃の種類によって異なります。
-2077	Melee attack - Attack strength is your Strength plus your Melee Weapons or Pole Weapons skill. |Missile attack - Attack strength is your Dexterity plus your Bow or Thrown Weapons skill.	近接攻撃――攻撃力は、腕力と近接武器または長柄武器の技能を足した値です。|飛び道具攻撃――攻撃力は、器用さと弓術または投擲の技能を足した値です。
+2077	Melee attack - Attack strength is your Strength plus your Melee Weapons or Pole Weapons skill. |Missile attack - Attack strength is your Dexterity plus your Bow or Thrown Weapons skill.	近接攻撃――攻撃力は、筋力と近接武器または長柄武器の技能を足した値です。|飛び道具攻撃――攻撃力は、器用さと弓術または投擲の技能を足した値です。
 2078	Spell strength - Spell strength is your skill in that spell type (Mage Spells or Priest Spells) plus your skill with that spell plus your Spellcraft. 	呪文の強さ――呪文の強さは、その呪文の系統（魔術または祈祷）の技能と、その呪文自体の技能と、呪文術を足した値です。 
 2079	There are numerous other factors which can affect your attack strength. Perhaps most importantly, your chance to hit is reduced by 1 for every point of Dexterity your target has.	攻撃力に影響するほかの要素も数多くあります。中でも特に重要なのは、相手の器用さが1上がるごとに、命中率が1下がることです。
 2080	Your chance to hit with a blow is roughly 50% plus 5% per level of attack strength. The damage is roughly the spell's base damage (usually 1-6 or 1-8) times the attack/spell strength.	打撃の命中率は、おおよそ50％に、攻撃力のレベルごとに5％を足した値です。ダメージは、おおよそ呪文の基本ダメージ（通常は1-6または1-8）に、攻撃力や呪文の強さを掛けた値です。
@@ -555,7 +555,7 @@ id	english	japanese
 2102	You should frequently save your progress, and be sure to use several different saved game slots (so that, if you don't like the way things are turning out, you can return to an earlier point in the story).	進行状況はこまめに保存し、保存スロットを複数使うようにしてください（物語の展開が気に入らなければ、以前の時点に戻れるように）。
 2103	You can use the Game Menu or press Control-S to bring up the Save Game window. You can use the Game Menu or press Control-O to bring up the Load Game window.	ゲームメニューを使うか、Controlキーと「S」キーを押すと、ゲームの保存ウィンドウが開きます。ゲームメニューを使うか、Controlキーと「O」キーを押すと、ゲームの読み込みウィンドウが開きます。
 2104	There are two special save game slots. The first is the Quicksave slot. When you press the F3 key, your game will be saved into this slot. When you press F4, the Quicksave slot is automatically reloaded.	特別なセーブスロットが2つあります。1つ目はクイックセーブのスロットです。F3キーを押すと、ゲームがこのスロットにセーブされます。F4キーを押すと、クイックセーブのスロットが自動的にロードされます。
-2105	Also, every so often as you wander around, the game will save itself automatically. This is the Autosave slot, which is at the lower right on the Load Game window.	また、町を歩き回っていると、ときどきゲームは自動的に保存します。これはオートセーブスロットで、ゲームの読み込みウィンドウの右下にあります。
+2105	Also, every so often as you wander around, the game will save itself automatically. This is the Autosave slot, which is at the lower right on the Load Game window.	また、歩き回っていると、ときどきゲームは自動的に保存します。これはオートセーブスロットで、ゲームの読み込みウィンドウの右下にあります。
 2111	Casting Spells	呪文の詠唱
 2112	Magic is one of the most powerful tools available to you in Avernum 4. Weapons are great, but nothing produces damage faster or more reliably than a good magic spell. Without magic, you will have a very difficult time succeeding.	魔法は、アヴァーナム4であなたが使える最も強力な道具の一つです。武器も優れていますが、良い魔法の呪文ほど速く確実にダメージを与えるものはありません。魔法がなければ、成功するのはとても難しいでしょう。
 2113	There are two different sorts of spells: Mage and Priest. Mage spells are good at dealing damage and affecting physical things. Priest spells are better at healing people and affecting the minds of foes.	呪文には二つの種類があります。魔術と祈祷です。魔術は、ダメージを与えたり物理的なものに作用させたりするのが得意です。祈祷は、人を癒したり敵の心に作用させたりするのが得意です。
@@ -805,7 +805,7 @@ id	english	japanese
 3912	Mass Curing	集団治療
 3913	Steel Skin	鋼の肌
 3914	Divine Fire	聖なる炎
-3915	Control Foes	敵支配
+3915	Control Foes	敵を支配
 3916	Enduring Armor	持久の鎧
 3917	Return Life	生命回帰
 3918	Divine Retribution	神の懲罰
@@ -951,7 +951,7 @@ id	english	japanese
 4899	Kill the Goo.	粘液の討伐
 4900	Swamp Nodules.	沼地の瘤
 4901	The Boneborer.	骨掘り
-4902	Message: Fort Dranlon.	ドランロン砦の伝言
+4902	Message: Fort Dranlon.	伝言: ドランロン砦
 4903	Grob's Tools.	グロブの道具
 4904	Goblin Trophies.	ゴブリンの戦利品
 4905	Hunting Swamplouse.	沼シラミ狩り
@@ -960,21 +960,21 @@ id	english	japanese
 4908	Icy Geodes.	氷の晶洞
 4909	Delivery: Tower of Magi.	魔術師の塔への配達
 4910	Cauldron-Spawn!	大釜生まれ！
-4911	Hunting the Wyrm.	大蛇狩り
+4911	Hunting the Wyrm.	竜狩り
 4912	Glowing Basalt.	輝く玄武岩
 4913	Research Notes.	研究メモ
-4914	Message: Camp Samuels.	伝言: サミュエルズ野営地
+4914	Message: Camp Samuels.	伝言: サミュエルズの野営地
 4915	Ogre Discipline.	オーガの規律
 4916	Message: Almaria.	伝言: アルマリア
 4917	Hunt Orchard Fungus.	果樹園の菌狩り
-4918	Message: The Castle.	城からの伝言
+4918	Message: The Castle.	伝言: 城
 4919	Great Cave Bandits.	大洞窟の山賊
 4920	Correlea's Needs.	コレリアの要望
 4921	Abyss Report.	深淵の報告
 4922	Ghall-Ihrno's Comfort.	ガル＝イルノの慰め
 4923	Hunt Szorizass.	ソリザス狩り
-4924	Wyrmkin Tails.	幼竜の尾
-4925	Message: Dharmon.	ダーモンからの伝言
+4924	Wyrmkin Tails.	竜族の尾
+4925	Message: Dharmon.	伝言: ダーモン
 4926	Mine Infestation.	鉱山の害虫大発生
 4927	Shaynee's Delivery.	シェイニーの配達
 4928	The Blosk Maps.	ブロスクの地図
@@ -988,7 +988,7 @@ id	english	japanese
 4936	Liberate the Spire.	尖塔の解放
 4937	Bandit Lair.	山賊の隠れ家
 4938	Elixir Needed.	霊薬の入手
-4939	Message: Bargha.	バルガの伝言
+4939	Message: Bargha.	伝言: バルガ
 4940	Fetching Tools.	道具の調達
 4941	The Mayor's Sash.	町長の飾り帯
 4942	Honeycomb Bandits.	蜂の巣洞窟の山賊
@@ -1072,7 +1072,7 @@ id	english	japanese
 5195	You met a fisherwoman named Marshall outside the Cotra west gate. She told you about an island southwest of the city, which she believes might be a good fishing ground.	コトラ西門の外で、マーシャルという漁師の女に会った。彼女は町の南西にある島について教えてくれた。良い漁場になるかもしれないという。
 5196	If you find a route to that island that doesn't involve using boats, she would appreciate it.	船を使わずにその島へ行く道を見つければ、彼女は喜ぶだろう。
 5197	You met a soldier named Grint in the tunnels under Fort Dranlon. He is a skilled chitrach hunter, but there is one bug that is too dangerous prey for him.	ドランロン砦の地下トンネルで、グリントという兵士に会った。彼はチトラッチ狩りの名手だが、ひとつだけ彼にも獲物にするには危険すぎる虫がいる。
-5198	It is in a cave east of his hiding place, and it has a reddish shell. He says that, if you kill it, he will owe you a favor.	それは彼の隠れ家の東にある洞窟にいて、赤みを帯びた甲殻を持つ。倒してくれたら、グリントは借りを返すと言っている。
+5198	It is in a cave east of his hiding place, and it has a reddish shell. He says that, if you kill it, he will owe you a favor.	それは彼の隠れ家の東にある洞窟にいて、赤みを帯びた甲殻を持つ。倒してくれたら、グリントはあなたたちに借りができると言っている。
 5199	Commander Mairwen is in charge of Fort Dranlon. She desperately needs some adventurers to find the source of the chitrachs that are plaguing the area. Once found, of course, it should be destroyed.	ドランロン砦を預かるのはマイルウェン司令官だ。この一帯を苦しめるチトラッチの発生源を探し出してくれる冒険者を切実に求めている。見つけしだい、もちろん破壊すべきだ。
 5201	Mother Phelps is the priestess of Fort Dranlon. An acolyte of hers, Terella Venia, left to explore the tunnels north and west of the fort. She never returned.	マザー・フェルプスはドランロン砦の女司祭だ。その見習いのテレッラ・ヴェニアが砦の北と西のトンネルを調べに出たが、戻ってこなかった。
 5202	If you find out what happened to her, Mother Phelps hopes that you will tell her.	彼女の身に何があったのかを突き止めたら、マザー・フェルプスに知らせてほしいと望んでいる。
@@ -1134,11 +1134,11 @@ id	english	japanese
 5271	A tenant in Kirchoff's inn left his room without paying. Also, this tenant, an unstable fellow by the name of Hrickis, left an unpleasant surprise in the room.	キルヒョフの宿屋の借り手が、代金を払わずに部屋を出ていった。しかも、この借り手は不安定な男フリキスで、部屋に厄介な置き土産を残していった。
 5272	This 'surprise' is in the upstairs room. If you kill the 'surprise,' Kirchoff will pay a hundred coins for your trouble.	その「置き土産」は二階の部屋にいる。「置き土産」を倒せば、キルヒョフが手間賃として百ゴールド払う。
 5273	There is a letter tacked to the job board. It is addressed: 'Efram. Silvar. Payment upon delivery.'	依頼掲示板に手紙が留めてある。宛名は「エフラム。シルヴァー。届けた者に報酬あり。」
-5274	Silvar is some distance to the south of Formello, a river port in the Eastern Gallery.	シルヴァーはフォルメロから南へかなり離れた所にある。フォルメロは東の回廊の川港だ。
+5274	Silvar is some distance to the south of Formello, a river port in the Eastern Gallery.	シルヴァーは東の回廊の川港で、フォルメロから南へかなり離れた所にある。
 5275	An unstable mage named Hrickis recently stayed in Formello and then, after he lost his welcome, took up residence in the caves northeast of town. His instability has led him to create certain creatures, which have threatened the local farmers.	不安定な魔術師フリキスは最近フォルメロに滞在していたが、居づらくなると、町の北東の洞窟に住みついた。不安定な性質のせいで妙な生き物を作り出し、それが地元の農民を脅かしている。
 5276	Sadly, Hrickis needs to be made to move on. If violence is necessary, this is sad but expected. When Hrickis is gone, report to Captain Graham for the reward. Be warned ... he is very dangerous.	残念だが、フリキスには立ち去ってもらう必要がある。暴力が必要なら、残念だが仕方ない。フリキスがいなくなったら、報酬のためグラハム隊長に報告しろ。警告しておく……奴は非常に危険だ。
-5277	There are a number of mines north of Formello. Alas, one of them, the Prongtail Mine, has been infested by spliceworms. The owner of the mine, Goodwife Hortense, wishes to see them removed.	フォルメロの北には鉱山がいくつもある。だが、そのうちのプ長尾鉱山が接ぎ蠕虫に荒らされている。鉱山の持ち主ホルテンス夫人は、それを取り除いてほしいと望んでいる。
-5278	Should an adventurer bold and true manage to slay eight of the foul beasts, Hortense will give a reward. She may be found down the road west from the Prongtail Mine.	勇敢で誠実な冒険者が、この忌まわしい獣を八匹倒せば、ホルテンスが報酬を出す。彼女はプ長尾鉱山から西へ続く道沿いにいるだろう。
+5277	There are a number of mines north of Formello. Alas, one of them, the Prongtail Mine, has been infested by spliceworms. The owner of the mine, Goodwife Hortense, wishes to see them removed.	フォルメロの北には鉱山がいくつもある。だが、そのうちのプロングテイル鉱山が接合蠕虫に荒らされている。鉱山の持ち主ホルテンス夫人は、それを取り除いてほしいと望んでいる。
+5278	Should an adventurer bold and true manage to slay eight of the foul beasts, Hortense will give a reward. She may be found down the road west from the Prongtail Mine.	勇敢で誠実な冒険者が、この忌まわしい獣を八匹倒せば、ホルテンスが報酬を出す。彼女はプロングテイル鉱山から西へ続く道沿いにいるだろう。
 5279	There is a sheet of paper tacked to the job board. It says, 'Take this to Tor. Fort Avernum.' Nothing else is written on it. It's rather peculiar.	依頼掲示板に紙が一枚留めてある。そこには「これをトアへ。アヴァーナム砦。」とだけ書かれている。ずいぶん奇妙だ。
 5280	Fort Avernum is east of Silvar, at the southeastern corner of the Eastern Gallery. Alas, the paper mentions no reward for its delivery.	アヴァーナム砦はシルヴァーの東、東の回廊の南東の隅にある。あいにく、その紙には届けた者への報酬については書かれていない。
 5281	Goodwife Esther will pay a reward to any adventurers who can clear the disgusting slimes that have infested her farm. Esther currently resides in Fort Duvno.	エスター夫人は、農場に巣くったおぞましいスライムを一掃してくれた冒険者に報酬を払う。エスターは今、ドゥヴノ砦に住んでいる。
@@ -1158,8 +1158,8 @@ id	english	japanese
 5296	A considerable reward will be paid for evidence of the destruction of the highwayman Skunky Joe. He was last reported seen roaming the roads around Fort Dranlon.	追いはぎスカンキー・ジョーを倒した証拠を持ってくれば、相当な報酬が出る。最後に目撃されたのは、ドランロン砦周辺の街道をうろついていたという。
 5297	Lorena, the Queen of the Slums, requests the assistance of adventurers. There is a huge slime lurking in the sewers, which is capable of spraying out deadly, noxious gasses. Several of her people have fallen to it.	スラムの女王ロレーナが、冒険者の助けを求めている。下水道に巨大なスライムが潜んでおり、致命的な毒ガスを吹き出すことができる。彼女の民が何人も犠牲になった。
 5298	A reward will be given to the adventurer who can find and destroy the slime. It will be modest, but it will come with the great gratitude of the lower classes of Silvar.	スライムを見つけて倒した冒険者には報酬が出る。額は少ないが、シルヴァーの下層民からの深い感謝が贈られる。
-5299	Orbus the alchemist requires hard to find ingredients for his work. To make curing potions, he needs swamp nodules. He will pay for six of them.	錬金術師オーバスは、仕事に使う入手困難な材料を必要としている。治療薬を作るため、沼の結節石が必要だ。六個分の代金を払うという。
-5300	Swamp nodules are stones infused with the foul gasses of the swamps. They can be found, among other places, in the swamps around Fort Dranlon. Orbus lives outside Cotra's west gate. Payment will be in potions.	沼の結節石は、沼の忌まわしいガスをしみ込ませた石だ。ドランロン砦周辺の沼などで見つかる。オーバスはコトラ西門の外に住んでいる。報酬は薬で支払われる。
+5299	Orbus the alchemist requires hard to find ingredients for his work. To make curing potions, he needs swamp nodules. He will pay for six of them.	錬金術師オーバスは、仕事に使う入手困難な材料を必要としている。治療薬を作るため、沼地の瘤が必要だ。六個分の代金を払うという。
+5300	Swamp nodules are stones infused with the foul gasses of the swamps. They can be found, among other places, in the swamps around Fort Dranlon. Orbus lives outside Cotra's west gate. Payment will be in potions.	沼地の瘤は、沼の忌まわしいガスをしみ込ませた石だ。ドランロン砦周辺の沼などで見つかる。オーバスはコトラ西門の外に住んでいる。報酬は薬で支払われる。
 5301	Merchants traveling to Fort Dranlon have been assaulted by a large, slug-like beast they have named The Boneborer. Angarahad, as part of her task as merchant liaison of Cotra, requires its destruction.	ドランロン砦へ向かう商人たちが、ナメクジに似た大きな獣に襲われている。商人たちはそれを骨掘りと名付けた。コトラの商人連絡役として、アンガラハッドはその討伐を求めている。
 5302	Payment will be in easily transported gems. The Boneborer slithers about in the swamp in the southwest corner of the Eastern Gallery.	報酬は持ち運びやすい宝石で支払われる。骨掘りは東の回廊の南西の隅の沼を這い回っている。
 5303	A letter has been tacked to the job board. It is addressed to 'Mother Phelps, of Fort Dranlon.'	依頼掲示板に手紙が留めてある。宛名は「ドランロン砦のマザー・フェルプス。」
@@ -1197,14 +1197,14 @@ id	english	japanese
 5337	The Great Cave has had difficulties with bandits recently. Two bands of raiders have been spotted near the south wall of the Great Cave. These reprobates are led by Abisynthe and Randolph Halfbreed.	大洞窟では最近、山賊に悩まされている。大洞窟の南壁の近くで、二つの襲撃団が目撃された。この不届き者どもを率いているのは、アビシンセとランドルフ混血だ。
 5338	Any adventurer who can kill these two bandits and report the feat to General Marapova will receive a considerable bounty.	この二人の山賊を倒し、その功績をマラポヴァ将軍に報告した冒険者には、相当な報奨金が与えられる。
 5339	Correlea, a wizard in the Castle, requires supplies to make investigations of a delicate and secret nature. The adventurer who can fulfill her needs will receive an appropriately magical reward.	城の魔術師コレリアは、極秘の繊細な調査を行うため物資を必要としている。彼女の要望に応えた冒険者には、それにふさわしい魔法の報酬が与えられる。
-5340	Correlea needs a swamp nodule, an icy geode, and a fragment of glowing basalt.	コレリアは、沼の結節石、氷の晶洞石、発光玄武岩のかけらを必要としている。
+5340	Correlea needs a swamp nodule, an icy geode, and a fragment of glowing basalt.	コレリアは、沼地の瘤、氷の晶洞、輝く玄武岩のかけらを必要としている。
 5341	In the recent troubles, it has been very difficult to keep watch on the Abyss. Intelligence on this treacherous area has been inadequate.	最近の騒乱で、深淵を見張るのは非常に難しくなっている。この油断ならない地域についての情報が不足している。
 5342	Levitt, Master of Intelligence at the Castle, wishes up to date reports from the Abyss settlements of Spire and Bargha. Payment for information about the current state of these settlements will be generous.	城の諜報長レヴィットは、深淵の集落である尖塔とバルガの最新の報告を求めている。これら集落の現状に関する情報には、気前のいい報酬が払われる。
-5343	The vahnatai Ghall-Ihrno has recently taken up residence at the Castle. Because of the unfortunate circumstances of his arrival in Avernum, he lost some supplies and needs replacements.	ヴァーナタイのゴール・イルノが最近、城に住みついた。アヴァーナムへ来た際の不運な事情で、物資の一部を失い、代わりが必要になった。
+5343	The vahnatai Ghall-Ihrno has recently taken up residence at the Castle. Because of the unfortunate circumstances of his arrival in Avernum, he lost some supplies and needs replacements.	ヴァーナタイのガル・イルノが最近、城に住みついた。アヴァーナムへ来た際の不運な事情で、物資の一部を失い、代わりが必要になった。
 5344	He needs two vahnatai cloaks and a waveblade of reasonable quality. He offers a reward.	彼はヴァーナタイの外套二つと、そこそこの品質のウェーブブレードを必要としている。報酬も出すという。
 5345	Some years back, the drake Szorizass attacked Fort Emerald from the north. It was driven off, but not before its breath did some damage to the walls. This slight has not been forgotten.	数年前、ドレイクのソリザスが北からエメラルド砦を襲った。追い払われたが、そのブレスで城壁に被害が出た。この恥辱は忘れられていない。
 5346	It is thought that Szorizass lives in the caverns to the north of Fort Emerald. The adventurer who destroys it will receive a reward from Captain Biden.	ソリザスはエメラルド砦の北の洞窟群に住んでいると考えられている。それを倒した冒険者には、バイデン隊長から報酬が与えられる。
-5347	Beadle, wizard-in-residence at Fort Emerald, requires some flawless green wyrmkin tails to make a desperately needed salve of a private nature.	ビードルは、エメラルド砦に常駐する魔術師だ。彼は、どうしても必要な私的な軟膏を作るため、傷のない緑のワームキンの尾を求めている。
+5347	Beadle, wizard-in-residence at Fort Emerald, requires some flawless green wyrmkin tails to make a desperately needed salve of a private nature.	ビードルは、エメラルド砦に常駐する魔術師だ。彼は、どうしても必要な私的な軟膏を作るため、傷のない緑の竜族の尾を求めている。
 5348	The tails required can probably be found in the caverns north of the fort. Be careful when fighting the creatures, as it is easy to damage the tail. The one who brings three tails will receive a magical reward.	必要な尾は、砦の北の洞窟群にいる可能性が高い。尾は傷つけやすいので、戦うときは注意しろ。尾を三本持ってきた者には、魔法の報酬が与えられる。
 5349	There is a letter here, addressed to someone named Tavernise in Dharmon. It looks like someone brought the letter here, gave up on the job, and tacked the letter on the board in disgust.	ここに手紙がある。宛名はダーモンにいるタヴァーニスという者だ。誰かがこの手紙を持ってきたが、仕事を投げ出し、うんざりして掲示板に留めていったようだ。
 5350	You are free to take the letter if you want to try to deliver it.	届けてみたいなら、手紙を持っていってかまわない。
@@ -1294,7 +1294,7 @@ id	english	japanese
 5519	General Marapova listens to the tale of your battles with the bandit leaders. She nods her approval and has a sack of coins brought to you. 'Not bad,' she says, 'for adventurers.'	マラポヴァ将軍は、山賊の首領たちとの戦いの話に耳を傾ける。満足げにうなずき、ゴールドの袋を持ってこさせる。「冒険者にしては、悪くない働きだ。」
 5520	Correlea takes the stones and inspects them. 'Yes, yes. Just what I needed.' In return, she presents you with a rod of polished hardwood. 'Fully charged,' she promises.	コレリアは石を受け取って調べる。「ええ、ええ。ちょうど必要だったものよ。」その礼として、磨かれた堅木のロッドを渡す。「魔力は満タンよ。」と約束する。
 5521	Levitt asks you many questions about the current state of the Abyss settlements. Defenses, current activity, and so on. Then he has a pouch of gemstones brought to you. 'I hope this pays for your time.'	レヴィットは深淵の集落の現状について、多くの質問をする。防備や最近の動きなどだ。それから宝石の袋を持ってこさせる。「これで君の時間に報いられるといいが。」
-5522	Ghall-Ihrno is beside himself with gratitude. 'Once again, you do me a kindness. In return, I present some of our vahnatai handiwork.' He gives you a pair of glowing crystals.	ゴール・イルノは感激のあまり落ち着かない様子だ。「またしても、君に世話になったな。その礼に、我らヴァーナタイの作品を贈ろう。」光る水晶を二つ渡す。
+5522	Ghall-Ihrno is beside himself with gratitude. 'Once again, you do me a kindness. In return, I present some of our vahnatai handiwork.' He gives you a pair of glowing crystals.	ガル・イルノは感激のあまり落ち着かない様子だ。「またしても、君に世話になったな。その礼に、我らヴァーナタイの作品を贈ろう。」光る水晶を二つ渡す。
 5523	You tell the captain about Szorizass. 'Well, that is a ten-year old bit of business finally settled.' In return for your efforts, you receive a hefty sack of silver coins.	隊長にソリザスのことを話す。「十年前の厄介事が、ようやく片付いたな。」働きへの礼として、ずっしり重いゴールドの袋を受け取る。
 5524	Beadle is very pleased to receive the tails. 'Thank goodness! I needed these. Urgently. Oh my.' In gratitude, he presents a silver charm. 'I made it myself. The magic in it is potent.'	ビードルは尻尾を受け取り、大いに喜ぶ。「ああ、助かった！　これが必要だったんです。急ぎでしてな。いやはや。」感謝のしるしに、銀のお守りを贈る。「私が自分で作ったものです。魔力は強いですよ。」
 5525	Tavernise takes the letter. He looks annoyed. 'This is weeks late! Why wasn't it here sooner, curse you!' He pays you for the message, but he isn't happy about it.	タヴァーニスは手紙を受け取る。不機嫌そうな顔だ。「何週間も遅れているぞ！　なぜもっと早く届けなかった、まったく！」伝言の代金は払うが、その顔は晴れない。
@@ -1343,24 +1343,24 @@ id	english	japanese
 5771	Also, there have been no sightings of the monsters living in the rivers and lakes for weeks. It is possible that Rentar-Ihrno's power was sustaining them, and that they might be gone now. Anything is possible.	また、川や湖に棲む怪物の目撃も、ここ数週間はない。レンタール・イルノの力が彼らを支えていて、今はもういなくなったのかもしれない。何でもありうる。
 5773	Then, at last, you reach the Castle. The haste of your journey prevented such wild luxuries as a bath, a hot meal, and a good night's sleep. Perhaps, once you report to King Starrus, you might be able to rest at last.	やがて、ついに城に着く。急ぎの旅だったため、風呂や温かい食事、ぐっすり眠ることなど、望むべくもなかった。スターラス王に報告したら、ようやく休めるかもしれない。
 5775	Of course, once you reach the Castle, you are shown to the throne room without delay. King Starrus leaves his chambers for the occasion, and appears before you in full royal regalia.	もちろん、城に着くとすぐに玉座の間へ通される。スターラス王はこの場のために私室から出てきて、王の正装姿であなたたちの前に現れる。
-5776	Your audience is only attended by you, Starrus, his guards, Rone, and Ghall-Ihrno. 	謁見に立ち会うのは、あなたたちとスターラス、その衛兵、ローン、ゴール・イルノだけだ。 
+5776	Your audience is only attended by you, Starrus, his guards, Rone, and Ghall-Ihrno. 	謁見に立ち会うのは、あなたたちとスターラス、その衛兵、ローン、ガル・イルノだけだ。 
 5777	Your audience is only attended by you, Starrus, his guards, Rone, and an envoy from the vahnatai. This one managed to survive to reach the Castle.	謁見に立ち会うのは、あなたたちとスターラス、その衛兵、ローン、そしてヴァーナタイの使者だけだ。この使者は辛うじて生き延び、城にたどり着いた。
 5778	You are asked many questions about what happened to Rentar-Ihrno and her fortress, and you answer them the best your hunger and fatigue allow.	レンタール・イルノと彼女の要塞に何が起きたのか、多くの質問を受ける。空腹と疲労の許す限りの答えを返す。
-5780	When you tell of the destruction of Rentar-Ihrno, Ghall-Ihrno looks faint. 'For us to have brought about the destruction of a Crystal Soul, even one who was ... twisted, it is very difficult for us. Necessary, but painful.'	レンタール・イルノの破壊を語ると、ゴール・イルノは青ざめる。「我らが水晶の魂の破壊をもたらすなど、たとえ……歪んだ者であっても、非常に難しいことだ。必要ではあったが、つらい。」
+5780	When you tell of the destruction of Rentar-Ihrno, Ghall-Ihrno looks faint. 'For us to have brought about the destruction of a Crystal Soul, even one who was ... twisted, it is very difficult for us. Necessary, but painful.'	レンタール・イルノの破壊を語ると、ガル・イルノは青ざめる。「我らが水晶の魂の破壊をもたらすなど、たとえ……歪んだ者であっても、非常に難しいことだ。必要ではあったが、つらい。」
 5781	When you tell of the destruction of Rentar-Ihrno, the vahnatai looks faint. 'For us to have brought about the destruction of a Crystal Soul, even one who was ... twisted, it is very difficult for us. Necessary, but painful.'	レンタール・イルノの破壊を語ると、ヴァーナタイの使者は青ざめる。「我らが水晶の魂の破壊をもたらすなど、たとえ……歪んだ者であっても、非常に難しいことだ。必要ではあったが、つらい。」
 5782	'We will mourn who Rentar-Ihrno was once and what she did for us. And we will forgive her for what she did later.'	「我々は、かつてのレンタール・イルノが何者であったか、そして彼女が我らのために何をしたかを悼もう。その後にしたことは、いずれ許そう。」
 5783	King Starrus frowns. He does not seem so inclined to forgive her for what she did to Avernum.	スターラス王は眉をひそめる。アヴァーナムに対して彼女がしたことを、そう簡単に許す気はないようだ。
 5784	The king says, 'I'm sure the vahnatai will recover from their grief. Much as, someday, we will be through grieving the many of our people murdered during Rentar-Ihrno's mad quest for vengeance.'	王は言う。「ヴァーナタイも、いずれ悲しみから立ち直るだろう。我々がいつか、レンタール・イルノの狂気の復讐で殺された多くの民を悼み終えるのと同じようにな。」
 5785	'In the end, your brave and decisive action saved our people a great deal of suffering. Already, the wounds that creature did to us are beginning to heal. The boats will sail again. The cities will recover.'	「結局、君たちの勇敢で決断力ある行動は、我が民を大きな苦しみから救った。あの怪物が我々に与えた傷も、すでに癒え始めている。船も再び出航する。都市も立ち直るだろう。」
 5786	The vahnatai makes a sniffling noise. King Starrus looks irritated. 'And now we should discuss some of the other difficulties facing our people.'	ヴァーナタイが鼻をすする音を立てる。スターラス王は苛立った様子だ。「さて、我が民が直面している他の困難について話し合うべきだな。」
-5788	When you tell of Rentar-Ihrno's return to vahnatai lands, Ghall-Ihrno looks very pleased. 'For us to have brought about the destruction of a Crystal Soul, even one who was ... twisted, would have been very difficult for us. Maybe necessary, but painful.'	レンタール・イルノがヴァーナタイの地へ戻ったことを語ると、ゴール・イルノは大いに喜ぶ。「我らが水晶の魂の破壊をもたらすなど、たとえ……歪んだ者であっても、我らには非常に難しかっただろう。必要だったかもしれないが、つらいことだ。」
+5788	When you tell of Rentar-Ihrno's return to vahnatai lands, Ghall-Ihrno looks very pleased. 'For us to have brought about the destruction of a Crystal Soul, even one who was ... twisted, would have been very difficult for us. Maybe necessary, but painful.'	レンタール・イルノがヴァーナタイの地へ戻ったことを語ると、ガル・イルノは大いに喜ぶ。「我らが水晶の魂の破壊をもたらすなど、たとえ……歪んだ者であっても、我らには非常に難しかっただろう。必要だったかもしれないが、つらいことだ。」
 5789	When you tell of Rentar-Ihrno's return to vahnatai lands, the vahnatai looks very pleased. 'For us to have brought about the destruction of a Crystal Soul, even one who was ... twisted, would have been very difficult for us. Maybe necessary, but painful.'	レンタール・イルノがヴァーナタイの地へ戻ったことを語ると、ヴァーナタイの使者は大いに喜ぶ。「我らが水晶の魂の破壊をもたらすなど、たとえ……歪んだ者であっても、我らには非常に難しかっただろう。必要だったかもしれないが、つらいことだ。」
 5790	'But now, with work, she can be remade. Healed. Perhaps our wizards can find a way to ... to cut the mad parts out of her, and make her safe.' King Starrus looks disturbed.	「だが今なら、努力すれば彼女を作り直せる。癒やせるのだ。我らの魔術師たちが、彼女の狂った部分を切り離し、安全な存在にできる方法を見つけられるかもしれない。」スターラス王は不安げな顔をする。
 5791	'Well, we can only hope that the vahnatai do a better job of keeping control of her than they did last time. We do not share your reverence for her. She has killed too many of us for that.'	「ならば、ヴァーナタイが前回よりうまく彼女を抑えてくれることを願うだけだ。我々は、君たちのように彼女を崇めはしない。彼女は我々の多くを殺しすぎた。」
 5792	The king continues. 'It is, I suppose, a good thing to forgive. When possible. And perhaps Rentar-Ihrno can find a way to atone for those she has murdered. But justice has not yet been done.'	王は続ける。「許すことは、おそらく良いことだろう。できるならばな。レンタール・イルノには、殺した者たちへの償いを見つけてもらいたいものだ。しかし、正義はまだ果たされていない。」
 5793	The vahnatai maintains a calm, diplomatic silence.	ヴァーナタイは落ち着いた外交的な沈黙を保つ。
 5794	'And now,' the king says, 'we should discuss some of the other difficulties facing our people.'	「さて」と王は言う。「我が民が直面している他の困難について話し合うべきだな。」
-5796	When you tell of Rentar-Ihrno's renewed vendetta against the Empire, Ghall-Ihrno looks disturbed. 'This is terrible news. Perhaps the worst possible thing. Now Rentar is still out there, uncontrolled and mad, provoking the Empire.'	レンタール・イルノが帝国への復讐を再開したことを語ると、ゴール・イルノは不安げな顔をする。「これは恐ろしい知らせだ。最悪と言ってもいいかもしれない。今もレンタールは野放しのまま狂っており、帝国を挑発している。」
+5796	When you tell of Rentar-Ihrno's renewed vendetta against the Empire, Ghall-Ihrno looks disturbed. 'This is terrible news. Perhaps the worst possible thing. Now Rentar is still out there, uncontrolled and mad, provoking the Empire.'	レンタール・イルノが帝国への復讐を再開したことを語ると、ガル・イルノは不安げな顔をする。「これは恐ろしい知らせだ。最悪と言ってもいいかもしれない。今もレンタールは野放しのまま狂っており、帝国を挑発している。」
 5797	When you tell of Rentar-Ihrno's renewed vendetta against the Empire, the vahnatai looks disturbed. 'This is terrible news. Perhaps the worst possible thing. Now Rentar is still out there, uncontrolled and mad, provoking the Empire.'	レンタール・イルノが帝国への復讐を再開したことを語ると、ヴァーナタイの使者は不安げな顔をする。「これは恐ろしい知らせだ。最悪と言ってもいいかもしれない。今もレンタールは野放しのまま狂っており、帝国を挑発している。」
 5798	'Perhaps, with work, she might have been remade. Healed. But now, instead, we are back to where we were decades ago. At war.' King Starrus looks equally disturbed.	「努力すれば、彼女を作り直し、癒やすこともできたかもしれない。だが今や、我々は何十年も前の状態に逆戻りした。戦争だ。」スターラス王も同様に不安げな顔をする。
 5799	'What we needed was justice. It is not enough that Rentar-Ihrno swears to leave us alone. She needs to both be called to account for what she has done and forced to not do it anymore.'	「我々に必要だったのは正義だ。レンタール・イルノが我々に干渉しないと誓うだけでは足りない。彼女は自らの行いの責任を問われ、二度とそれをできないようにされねばならない。」
@@ -1424,9 +1424,9 @@ id	english	japanese
 6108	Levitt, the head intelligence officer of the Castle, wants your help investigating the Darkside Loyalists. Now that you have learned that their leader, Dorikas, may be hiding in the caves west of the Abyss, you should hunt him down.	レヴィットは、ダークサイドの信奉者の調査への協力を求めている。彼らの首領ドリカスが深淵の西の洞窟に潜んでいるかもしれないと分かった今、彼を追い詰めるべきだ。
 6109	Correlea, Rone's assistant in the Castle, is trying to learn how to destroy the shades. She asked you to go to Dharmon or Blosk, find the shade there, and chop a bit off of it. Then return the piece to her in a special vial she provided.	城でローンの助手を務めるコレリアは、亡霊を破壊する方法を探っている。彼女はあなたたちに、ダーモンかブロスクへ行って亡霊を一体見つけ、その一部を削り取り、彼女が用意した特殊な小瓶に入れて持ち帰れと頼んだ。
 6110	Correlea, Rone's assistant in the Castle, is trying to learn how to destroy the shades. She believes that you might learn more in Rentar-Ihrno's fortress, which is west of Fort Remote. See if you can find something.	城でローンの助手を務めるコレリアは、亡霊を破壊する方法を探っている。彼女は、リモート砦の西にあるレンタール・イルノの要塞に手がかりがあるかもしれないと考えている。何か見つけられないか探ってみろ。
-6111	Correlea, Rone's assistant in the Castle, is trying to learn how to destroy the shades. Now that she has provided you with the onyx scepter and instructions for its use, you might be able to destroy one of them. Try it.	コレリアが、オニキスの笏と使用法を用意してくれた。これで亡霊の一体を倒せるかもしれない。試してみろ。
+6111	Correlea, Rone's assistant in the Castle, is trying to learn how to destroy the shades. Now that she has provided you with the onyx scepter and instructions for its use, you might be able to destroy one of them. Try it.	城でローンの助手を務めるコレリアは、亡霊を破壊する方法を探っている。彼女がオニキスの笏と使用法を用意してくれたので、亡霊の一体を倒せるかもしれない。試してみろ。
 6112	Correlea, Rone's assistant in the Castle, has taught you how to destroy the shades. Do so.	城でローンの助手を務めるコレリアは、亡霊を破壊する方法をあなたたちに教えた。さあ、実行せよ。
 6113	There is a demon underneath Patrick's Tower named Lord Bhoralon. Solberg, current master of the Tower, asked you to find a way down there and kill it.	パトリックの塔の地下には、ボラロン卿と呼ばれるデーモンがいる。塔の現在の主であるソルバーグは、あなたたちにそこへ下りる道を見つけ、それを倒すよう頼んだ。
 6114	Solberg of Patrick's Tower gave you permission to locate the legendary blade Demonslayer. You can find the way there by searching the northeast wall of the Scree Caves, northwest of Fort Emerald.	パトリックの塔のソルバーグは、伝説の剣デーモンスレイヤーを探す許可を与えた。その場所への道は、エメラルド砦の北西にある岩屑の洞窟の北東の壁を調べれば見つかる。
 6115	General Howe, master of Fort Remote, asked you to question his vahnatai prisoner. The prisoner is located in the hidden cells, reachable through a concealed passage in the southeastern corner of the fort.	リモート砦の主であるハウ将軍は、捕虜のヴァーナタイを尋問するよう頼んだ。捕虜は隠し牢におり、砦の南東の角にある隠し通路から行ける。
-6116	Battlemaster Crewl, warlord of the Abyss city of Bargha, will help you reach the remote northwestern tunnels. All you have to do is go west, find the lair of the enemy agent Imiriel, and destroy her. She may be hidden in a farmhouse.	バルガの軍閥の首領、クルール戦闘長は、人里離れた北西の坑道へ行く手助けをしてくれる。あなたたちがすべきことは、西へ向かい、敵の工作員イミリエルの隠れ家を見つけて、彼女を倒すことだけだ。彼女は農家に身を隠しているかもしれない。
+6116	Battlemaster Crewl, warlord of the Abyss city of Bargha, will help you reach the remote northwestern tunnels. All you have to do is go west, find the lair of the enemy agent Imiriel, and destroy her. She may be hidden in a farmhouse.	深淵の都市バルガの軍閥の首領、クルール戦闘長は、人里離れた北西の坑道へ行く手助けをしてくれる。あなたたちがすべきことは、西へ向かい、敵の工作員イミリエルの隠れ家を見つけて、彼女を倒すことだけだ。彼女は農家に身を隠しているかもしれない。

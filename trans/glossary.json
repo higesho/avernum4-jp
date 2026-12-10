@@ -1420,7 +1420,7 @@
 },
 {
 "en": "Etunimdiam",
-"ja": "エトゥニム",
+"ja": "エトゥニムディアム",
 "keep": true,
 "cat": "creature/person/person",
 "max_bytes": 19
@@ -1441,7 +1441,7 @@
 },
 {
 "en": "Ghall-Ihrno",
-"ja": "ゴール・イルノ",
+"ja": "ガル・イルノ",
 "keep": true,
 "cat": "creature/person/person",
 "max_bytes": 19
@@ -1744,7 +1744,7 @@
 },
 {
 "en": "Quickghast",
-"ja": "クイックゴースト",
+"ja": "クイックガスト",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -3419,7 +3419,7 @@
 },
 {
 "en": "Control Foes",
-"ja": "敵支配",
+"ja": "敵を支配",
 "keep": true,
 "cat": "term in text"
 },
@@ -3782,7 +3782,7 @@
 },
 {
 "en": "Green Demonspawn",
-"ja": "緑の悪魔の子",
+"ja": "緑の悪魔児",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -4031,7 +4031,7 @@
 },
 {
 "en": "Lich Anastasia",
-"ja": "アナスタシア",
+"ja": "リッチアナスタシア",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -4119,8 +4119,8 @@
 },
 {
 "en": "Mine",
-"ja": "鉱山",
-"keep": false,
+"ja": "地雷",
+"keep": true,
 "cat": "object",
 "max_bytes": 19
 },
@@ -5531,7 +5531,7 @@
 },
 {
 "en": "Brigand Archer",
-"ja": "盗賊の射手",
+"ja": "山賊の射手",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -5879,7 +5879,7 @@
 },
 {
 "en": "Cave Stair West",
-"ja": "洞窟の西階段",
+"ja": "西向きの洞窟階段",
 "keep": true,
 "cat": "object",
 "max_bytes": 19
@@ -5928,7 +5928,7 @@
 },
 {
 "en": "CaveStair D West",
-"ja": "洞窟の西階段D",
+"ja": "西向きの洞窟階段",
 "keep": true,
 "cat": "object",
 "max_bytes": 19
@@ -6272,7 +6272,7 @@
 },
 {
 "en": "Cryos Demon",
-"ja": "氷雪のデーモン",
+"ja": "クライオスデーモン",
 "keep": true,
 "cat": "creature",
 "max_bytes": 19
@@ -6342,7 +6342,7 @@
 },
 {
 "en": "Crystal Wyrmkin",
-"ja": "水晶の大蛇族",
+"ja": "水晶の竜族",
 "keep": true,
 "cat": "creature",
 "max_bytes": 19
@@ -6537,7 +6537,7 @@
 },
 {
 "en": "Disruption Ward",
-"ja": "妨害の衛士",
+"ja": "妨害の結界",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -6772,7 +6772,7 @@
 },
 {
 "en": "Enraged Wyrmkin",
-"ja": "激怒の大蛇族",
+"ja": "激怒の竜族",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -7037,7 +7037,7 @@
 },
 {
 "en": "Fire Ward",
-"ja": "火の衛士",
+"ja": "火の結界",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -7490,7 +7490,7 @@
 },
 {
 "en": "Green Wyrmkin",
-"ja": "緑の大蛇族",
+"ja": "緑の竜族",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -7828,7 +7828,7 @@
 },
 {
 "en": "Ice Ward",
-"ja": "氷の衛士",
+"ja": "氷の結界",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -7954,7 +7954,7 @@
 },
 {
 "en": "Inferno Wyrmkin",
-"ja": "業火の幼竜",
+"ja": "業火の竜族",
 "keep": true,
 "cat": "creature",
 "max_bytes": 19
@@ -9151,7 +9151,7 @@
 },
 {
 "en": "Plate",
-"ja": "板金鎧",
+"ja": "皿",
 "keep": true,
 "cat": "item",
 "max_bytes": 25
@@ -10150,7 +10150,7 @@
 },
 {
 "en": "Slavemaster Kragg",
-"ja": "奴隷商クラッグ",
+"ja": "奴隷監督クラッグ",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -10192,7 +10192,7 @@
 },
 {
 "en": "Slith Charmbearer",
-"ja": "スリスの魅了使い",
+"ja": "スリスのお守り持ち",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -10457,7 +10457,7 @@
 },
 {
 "en": "Spitting Wyrmkin",
-"ja": "唾吐く大蛇族",
+"ja": "唾吐く竜族",
 "keep": true,
 "cat": "creature",
 "max_bytes": 19
@@ -10625,7 +10625,7 @@
 },
 {
 "en": "Steel Ward",
-"ja": "鋼の衛士",
+"ja": "鋼の結界",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -11269,7 +11269,7 @@
 },
 {
 "en": "Venom Ward",
-"ja": "毒の衛士",
+"ja": "毒の結界",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -11297,7 +11297,7 @@
 },
 {
 "en": "Vicious Boremaggot",
-"ja": "凶暴なボアマゴット",
+"ja": "凶暴ボアマゴット",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -13057,7 +13057,7 @@
 },
 {
 "en": "Message: Fort Dranlon",
-"ja": "ドランロン砦の伝言",
+"ja": "伝言: ドランロン砦",
 "keep": true,
 "cat": "quest title"
 },
@@ -13105,7 +13105,7 @@
 },
 {
 "en": "Hunting the Wyrm",
-"ja": "大蛇狩り",
+"ja": "竜狩り",
 "keep": true,
 "cat": "quest title"
 },
@@ -13135,7 +13135,7 @@
 },
 {
 "en": "Message: The Castle",
-"ja": "城からの伝言",
+"ja": "伝言: 城",
 "keep": true,
 "cat": "quest title"
 },
@@ -13171,13 +13171,13 @@
 },
 {
 "en": "Wyrmkin Tails",
-"ja": "幼竜の尾",
+"ja": "竜族の尾",
 "keep": true,
 "cat": "quest title"
 },
 {
 "en": "Message: Dharmon",
-"ja": "ダーモンからの伝言",
+"ja": "伝言: ダーモン",
 "keep": true,
 "cat": "quest title"
 },
@@ -13261,7 +13261,7 @@
 },
 {
 "en": "Message: Bargha",
-"ja": "バルガの伝言",
+"ja": "伝言: バルガ",
 "keep": true,
 "cat": "quest title"
 },
